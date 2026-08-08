@@ -1,0 +1,7 @@
+tunnel: <TUNNEL_UUID>
+credentials-file: /path/to/<TUNNEL_UUID>.json
+
+ingress:
+  - hostname: play.example.com
+    service: tcp://127.0.0.1:30120
+  - service: http_status:404

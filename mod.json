@@ -1,0 +1,7 @@
+{
+  "id": "dev.twilitrealm.dusklight.multiplayer",
+  "name": "Dusklight Multiplayer",
+  "version": "0.1.0",
+  "author": "Dusklight contributors",
+  "description": "Loopback TCP transport spike for host-authoritative multiplayer"
+}
